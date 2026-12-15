@@ -1,16 +1,16 @@
 <div align="center">
   <img src="https://avatars.githubusercontent.com/u/25350081?s=240" width="108" alt="SoverX">
   <h1>SoverX · Дмитро Шевченко</h1>
-  <strong>Software Developer &amp; System Administrator · Ukraine 🇺🇦</strong>
+  <strong>Founder of SoverX · System Administrator · Ukraine 🇺🇦</strong>
   <p><em>Beyond Expectations</em></p>
   <a href="https://soverx.top/">Портфоліо / Portfolio</a> · <a href="https://github.com/soverx?tab=repositories">Репозиторії / Repositories</a>
 </div>
 
 ## Привіт, я Дмитро
 
-Я програміст і системний адміністратор з України. Під ім’ям **SoverX** розробляю власні сервіси й підтримую інфраструктуру, на якій вони працюють. Пишу Telegram-ботів на Python, налаштовую Linux-сервери й автоматизую розгортання застосунків.
+Я засновник **SoverX** і системний адміністратор з України. Я визначаю, як мають працювати мої сервіси, ухвалюю рішення щодо архітектури й адмініструю сервери. **Код для моїх проєктів пишуть ШІ-асистенти.** Я ставлю їм завдання, перевіряю результат і вирішую, що варто змінити.
 
-У **SwiftDevBot** я вирішую задачу, з якою стикався під час розробки ботів. Як додати до нового бота підписки або приймання оплат без повторного написання тих самих функцій? Для цього я виношу їх в окремі модулі, які можна поєднувати в різних проєктах.
+Наприклад, у **SwiftDevBot** я хочу підключати підписки та платежі до різних ботів без повторної розробки. Тому для цих функцій я обрав окремі модулі.
 
 ### Над чим працюю
 
@@ -22,13 +22,13 @@
 
 ## English
 
-I'm **Dmytro Shevchenko**, a software developer and system administrator from Ukraine. I build Telegram bots in Python, manage Linux servers and automate deployments for my own projects.
+I'm **Dmytro Shevchenko**, the founder of SoverX and a system administrator from Ukraine. I define how my products should work, make architecture decisions and manage the servers. **AI assistants write the code for my projects.** I give them specific tasks, test the results and decide what needs to change.
 
-I started **SwiftDevBot** to solve a recurring problem. Each new bot needed familiar features like subscriptions and payments. I now build those features as modules I can combine across projects.
+For **SwiftDevBot**, I chose a modular design so that different Telegram bots can share subscription and payment features.
 
-I'm also developing **SoverX.ONE**, a portal for my services with a shared sign-in through SoverX ID, and **MyCash.rip**, a Telegram assistant for logging expenses and tracking subscription renewals.
+My other projects include **SoverX.ONE**, a portal for my services with a shared sign-in through SoverX ID, and **MyCash.rip**, a Telegram assistant for logging expenses and tracking subscription renewals.
 
-### Технології / Tech stack
+### Технології моїх проєктів / Technologies used in my projects
 
 <img src="https://skillicons.dev/icons?i=python,ts,fastapi,nextjs,postgres,redis,linux,docker,git&amp;perline=5" alt="Python, TypeScript, FastAPI, Next.js, PostgreSQL, Redis, Linux, Docker, Git">
 
